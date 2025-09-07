@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looker Coffee Data Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>☕ Looker Coffee Dashboard</h1>
+            <p>Real-time data from Looker Coffee Demo</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <button id="connect-btn" onclick="connectToLooker()">Connect to Looker</button>
+                <button id="fetch-products-btn" onclick="fetchTopProducts()" disabled>Get Top Products</button>
+                <button id="fetch-sales-btn" onclick="fetchSalesData()" disabled>Get Sales Data</button>
+            </div>
+
+            <div class="status" id="status">
+                Ready to connect to Looker
+            </div>
+
+            <div class="data-section">
+                <h2>Top Selling Products</h2>
+                <div id="products-container" class="data-container">
+                    Click "Get Top Products" to load data
+                </div>
+            </div>
+
+            <div class="data-section">
+                <h2>Sales by Location</h2>
+                <div id="sales-container" class="data-container">
+                    Click "Get Sales Data" to load data
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
